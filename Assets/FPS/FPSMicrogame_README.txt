@@ -1,4 +1,4 @@
-FPS Microgame - Version 3.0.0
+FPS Microgame - Version 5.0.0
 =============================
 
 This is the FPS Microgame package. Learn to create your own FPS game with this example project.
@@ -6,6 +6,41 @@ Learn more about the project here: http://u3d.as/1E4y
 
 Changelog
 ---------
+
+## [5.0.2] - 2025-01-20
+
+### Changed
+- Now used new Input System
+
+## [5.0.1] - 2024-11-11
+
+### Fixed
+- Removed reference to now deprecated mods
+
+## [5.0.0] - 2024-06-26
+
+### Changed
+- Updated to work with Unity 6
+- Fixed deprecated API
+- Re-encoded video to fix warnings
+
+## [4.0.2] - 2024-06-13
+
+### Changed
+- Updated some text in the IET
+- Updated to work with 2022.3
+
+## [4.0.1] - 2022-10-27
+
+### Changed
+- Package updates
+- Tutorials: minor copy fixes.
+
+## [4.0.0] - 2022-04-05
+
+### Changed
+- Use Unity 2021.3.0f1
+
 ## [3.0.0] - 2022-02-23
 
 ### Changed

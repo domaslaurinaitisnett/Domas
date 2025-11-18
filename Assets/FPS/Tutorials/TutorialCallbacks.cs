@@ -2,6 +2,7 @@
 using Unity.Tutorials.Core.Editor;
 using UnityEditor;
 using UnityEngine.AI;
+using Unity.AI.Navigation;
 
 namespace Unity.Tutorials
 {
@@ -23,9 +24,10 @@ namespace Unity.Tutorials
         {
             if (!navMeshSurface)
             {
-                navMeshSurface = GameObject.FindObjectOfType<NavMeshSurface>();
+                navMeshSurface = FindFirstObjectByType<NavMeshSurface>();
             }
-            UnityEditor.AI.NavMeshBuilder.ClearAllNavMeshes();
+            
+            NavMesh.RemoveAllNavMeshData();
             navMeshSurface.navMeshData = null;
         }
 
@@ -68,7 +70,7 @@ namespace Unity.Tutorials
 
         public void StartTutorial(Tutorial tutorial)
         {
-            TutorialManager.Instance.StartTutorial(tutorial);
+            TutorialWindowUtils.StartTutorial(tutorial);
         }
     }
 }

@@ -12,16 +12,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
   m_Name: Walkthrough7-005
   m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: Build and publish
   m_Paragraphs:
     m_Items:
-    - m_Type: 6
+    - m_Type: 9
       Title:
         m_Untranslated: 
       Text:
         m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
       m_Tutorial: {fileID: 0}
       m_Image: {fileID: 2800000, guid: 7047302abcab8496488f93b3f766350d, type: 3}
+      m_VideoUrl: 
       m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 2800000, guid: 7047302abcab8496488f93b3f766350d, type: 3}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
       m_CriteriaCompletion: 0
       m_Criteria:
         m_Items: []
@@ -31,6 +43,7 @@ MonoBehaviour:
         - m_SelectorType: 1
           m_ViewType:
             m_TypeName: 
+          m_FocusEditorWindow: 0
           m_EditorWindowType:
             m_TypeName: Unity.Tutorials.Core.Editor.TutorialWindow, Unity.Tutorials.Core.Editor,
               Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
@@ -46,20 +59,25 @@ MonoBehaviour:
       m_TutorialButtonText: 
     - m_Type: 0
       Title:
-        m_Untranslated: Build and publish
+        m_Untranslated: 
       Text:
-        m_Untranslated: "Before you publish your game, discover more ways to customize
-          it with the FPS<a href=\"https://learn.unity.com/project/fps-template\">Creative
-          Mods</a>.\n\nWhen you\u2019re ready, this tutorial will guide you through
+        m_Untranslated: "When you\u2019re ready, this tutorial will guide you through
           building and publishing your game on a webpage that you can share with
-          friends!\n\n<b>BONUS:</b> by publishing your game, you\u2019ll unlock a
-          powerful <b>Sniper Rifle</b> to use in future builds!\n\n<b>Notes:</b>\n\n\u2022
-          The Creative Mods link above will open the <b>Unity Learn</b> website in
-          your default browser.\n\n\u2022 Please keep in mind that building this
+          friends!\n\n<b>Notes:</b>\n\n\u2022 Please keep in mind that building this
           Unity project can take some time."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
       m_Tutorial: {fileID: 0}
       m_Image: {fileID: 0}
+      m_VideoUrl: 
       m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
       m_CriteriaCompletion: 0
       m_Criteria:
         m_Items: []
@@ -76,9 +94,19 @@ MonoBehaviour:
         m_Untranslated: 
       Text:
         m_Untranslated: Select <b>Start</b> to begin.
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
       m_Tutorial: {fileID: 0}
       m_Image: {fileID: 0}
+      m_VideoUrl: 
       m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
       m_CriteriaCompletion: 0
       m_Criteria:
         m_Items: []
@@ -111,6 +139,7 @@ MonoBehaviour:
   DoneButton:
     m_Untranslated: Done
   m_CompletedSound: {fileID: 8300000, guid: 93fbb109633e844259ea828442bda0cb, type: 3}
+  m_FaqEntries: []
   m_AutoAdvance: 0
   Showing:
     m_PersistentCalls:
